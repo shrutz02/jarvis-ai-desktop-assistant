@@ -1,0 +1,37 @@
+{
+  "version": "1.0",
+  "description": "User-configurable safe JARVIS routines. Every step uses allowlisted intents.",
+  "routines": {
+    "study mode": {
+      "label": "Study Mode",
+      "greeting": "Activating study mode.",
+      "steps": [
+        {"intent": "open_app", "target": "vs code"},
+        {"intent": "open_website", "target": "wikipedia"}
+      ]
+    },
+    "coding mode": {
+      "label": "Coding Mode",
+      "greeting": "Activating coding mode.",
+      "steps": [
+        {"intent": "open_app", "target": "vs code"},
+        {"intent": "open_website", "target": "github"}
+      ]
+    },
+    "break mode": {
+      "label": "Break Mode",
+      "greeting": "Activating break mode. Pausing cursor control.",
+      "steps": [
+        {"intent": "pause_cursor", "target": null},
+        {"intent": "open_website", "target": "youtube"}
+      ]
+    },
+    "focus mode": {
+      "label": "Focus Mode",
+      "greeting": "Focus mode engaged. Disabling cursor control.",
+      "steps": [
+        {"intent": "disable_cursor", "target": null}
+      ]
+    }
+  }
+}

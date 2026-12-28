@@ -1,0 +1,24 @@
+# Python / virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environment & secrets
+.env
+*.key
+*.pem
+
+# Local runtime data & logs
+data/
+logs/
+models/*.task
+*.db
+*.sqlite3
+
+# Test / editor artifacts
+.pytest_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/

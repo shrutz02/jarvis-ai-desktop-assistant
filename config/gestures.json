@@ -1,0 +1,32 @@
+{
+  "version": "1.2",
+  "description": "Configurable palm-scale-normalized gesture thresholds and mappings (Phases 3-4).",
+  "stability_frames": 4,
+  "fist_stability_frames": 10,
+  "debounce_ms": 350,
+  "pinch_threshold_norm": 0.32,
+  "pinch_release_threshold_norm": 0.45,
+  "scroll_deadzone_norm": 0.015,
+  "scroll_multiplier": 12,
+  "sensitivity": 1.0,
+  "cursor": {
+    "sensitivity": 1.0,
+    "smoothing_alpha": 0.35,
+    "jitter_deadzone_px": 2.5,
+    "mirror_x": true,
+    "active_region": {
+      "left": 0.15,
+      "top": 0.15,
+      "right": 0.85,
+      "bottom": 0.85
+    }
+  },
+  "mappings": {
+    "move_index": "cursor_move",
+    "pinch_thumb_index": "left_click",
+    "pinch_thumb_middle": "right_click",
+    "two_finger_vertical": "scroll",
+    "open_palm": "pause_cursor",
+    "closed_fist": "emergency_pause"
+  }
+}

@@ -1,0 +1,30 @@
+# Core Phase 1 dependencies (installed and verified in Phase 1)
+python-dotenv==1.2.5
+psutil==7.2.2
+pytest==9.2.0
+
+# Planned phase-by-phase dependencies (verified compatible with Python 3.15 on PyPI;
+# uncomment and install as each phase begins — see README.md):
+#
+# Phase 2-3 (Computer Vision & Hand Tracking — installed in Phase 2)
+# Note: mediapipe 1.5.0 pulls opencv-contrib-python (avoid installing both
+# opencv-python and opencv-contrib-python together to prevent cv2 conflicts)
+numpy==2.5.5
+opencv-contrib-python==5.1.0.95
+mediapipe==1.5.0
+#
+# Phase 4 (Desktop Cursor Control — installed in Phase 4)
+PyAutoGUI==0.9.54
+#
+# Phase 5 (Voice Assistant — installed in Phase 5; using sounddevice instead of
+# PyAudio because PyAudio 0.2.14 has no Python 3.15 Windows wheel yet)
+sounddevice==0.5.6
+SpeechRecognition==3.19.0
+pyttsx3==2.99
+#
+# Phase 6 (AI Intelligence — installed in Phase 6)
+google-genai==3.12.0
+#
+# Phase 8 (Futuristic Desktop GUI — installed in Phase 8; using
+# PySide6_Essentials to avoid unused WebEngine/PDF RAM & download bloat)
+PySide6_Essentials==6.12.1
